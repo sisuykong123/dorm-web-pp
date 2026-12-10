@@ -59,7 +59,7 @@ ScrollReveal().reveal(".about_card", {
 
 // ដាក់លីង ABA USD សម្រាប់ផលិតផលនីមួយៗ (ម្នាក់មួយលីង តាមតម្លៃរបស់វា)
 const payLinks = {
-  "Living Room Decorate": "https://pay.ababank.com/oRF8/ts0zcu0z",
+  "Living Room Decorate": "https://pay.ababank.com/oRF8/qoakd6o7",
   "Waredrop": "https://pay.ababank.com/oRF8/dohs2gr1",
   "Rent a night": "https://pay.ababank.com/oRF8/l9vpwwvk",
   "Rent Private House": "https://pay.ababank.com/oRF8/phfjr3jw",
